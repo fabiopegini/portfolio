@@ -1,0 +1,73 @@
+@import "colors.css";
+
+header {
+  position: fixed;
+  width: 100%;
+  padding: 0.5rem 0;
+  background: var(--grayblue);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 4px 0 var(--darkblue);
+  z-index: 999;
+}
+
+nav {
+  width: fit-content;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.5rem;
+  border: 1px solid var(--darkblue);
+}
+
+nav > a {
+  padding: 0.5rem;
+  background-color: var(--beige);
+  color: var(--darkblue);
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 75ms ease-in-out;
+}
+
+nav a:first-child {
+  border-bottom-left-radius: 0.5rem;
+  border-top-left-radius: 0.5rem;
+}
+
+nav > a:nth-of-type(2) {
+  border-bottom-left-radius: 0rem;
+  border-top-left-radius: 0rem;
+}
+
+nav > a:hover {
+  color: var(--darkred);
+  text-shadow: 0 0 0 var(--darkred);
+}
+
+nav > a:active {
+  color: white;
+  text-shadow: 0 0 0 white;
+}
+
+nav > a::after {
+  position: relative;
+  bottom: 2px;
+  left: 0.5rem;
+  content: "";
+  font-size: 0.5rem;
+  border-right: 1px solid var(--darkred);
+}
+
+nav > a:last-child {
+  border-bottom-left-radius: 0rem;
+  border-top-left-radius: 0rem;
+  border-bottom-right-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+nav > a:last-child::after {
+  border-right: none;
+  margin: 0;
+}

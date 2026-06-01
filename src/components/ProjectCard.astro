@@ -1,0 +1,25 @@
+---
+import { Image } from "astro:assets"
+import '../styles/project_card.css'
+import NodeSVG from "../images/NodeSVG.astro"
+import ReactSVG from "../images/ReactSVG.astro"
+import TypescriptSVG from "../images/TypescriptSVG.astro"
+
+const { title, img, description, technologies } = Astro.props
+---
+<div class="project_card">
+  <div class="container_img">
+    <Image class='project_img' src={img.src} alt={img.alt} />
+  </div>
+  <div class="container_col">
+    <h2 class="project_title">{title}</h2>
+    <p class="project_description">{description}</p>
+    <div class="container_row">
+      {technologies?.map((tech: string) => <p class="tech">
+        {tech.includes('Node') && <NodeSVG />}
+        {tech.includes('React') && <ReactSVG />}
+        {tech.includes('Typescript') && <TypescriptSVG />}
+        {tech}</p>)}
+    </div>
+  </div>
+</div>

@@ -1,17 +1,48 @@
 ---
+import BaseLayout from "../layouts/BaseLayout.astro"
+import '../styles/global.css'
+import '../styles/index.css'
+import { Image } from 'astro:assets'
+import portrait from '../images/retrato.jpg'
+import placeholderImg from '../images/fondo.jpg'
+import ProjectCard from "../components/ProjectCard.astro"
 
+const pageTitle = 'Portfolio 💻'
+
+const title = "Modulo de usuarios con Auth"
+
+const img = {
+	src: placeholderImg,
+	alt: 'Imagen del preview del proyecto 1'
+}
+
+const description = 'Registro y login de usuarios. Frontend y backend realizado desde cero.'
+const technologies = ['Typescript', 'React', 'Node']
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout pageTitle={pageTitle}>
+	<main>
+		<section class="intro_section">
+			<div>
+				<Image class='portrait' src={portrait} alt='Foto retrato' />
+			</div>
+			<h1>Hola, soy Fabio <span class="circle">👋</span></h1>
+			<p>Soy desarrollador web autodidacta. Llevo los ultimos 3 años aprendiendo desarrollo web, utilizando recursos de aprendizaje en internet como: <span class="cursive">FullStackOpen, FreeCodeCamp, Roadmap.sh, Youtube,</span> entre otros.
+			</p>
+			<p>
+				Aunque ha sido un proceso complicado de compaginar con otras tareas de mi día a día, he logrado alcanzar un conocimiento básico en tecnologías como: <span class="bold">Stack MERN <span class="cursive">(MongoDB, Express, React, Node)</span>, SQL, Astro, Typescript y Python.</span>
+			</p>
+			<p>
+			Por otra parte, he realizado un curso  con certificado profesional para reforzar mis bases en HTML, CSS y Javascript, siendo este <span class="bold cursive">Confección y Publicación de páginas web.</span>
+			</p>
+		</section>
+		<section class="projects_section">
+			<h1>Mis proyectos ✒️</h1>
+			<ProjectCard title={title} img={img} description={description} technologies={technologies}/>
+			<ProjectCard title={title} img={img} description={description} technologies={technologies}/>
+		</section>
+		<section class="socials_section">
+
+		</section>
+	</main>
+</BaseLayout>
