@@ -1,5 +1,5 @@
 main {
-  margin-top: 1.5rem;
+  margin-top: 1rem;
   padding: 1rem 0;
   width: 100%;
 }
@@ -9,20 +9,12 @@ img {
   background-size: cover;
 }
 
-.portrait {
-  width: 100px;
-  height: 100px;
-  border: 2px solid var(--darkblue);
-  border-radius: 50%;
-}
-
 section {
   box-sizing: border-box;
   width: 100%;
   padding: 3rem;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
   gap: 0.75rem;
   color: var(--darkblue);
@@ -32,13 +24,40 @@ section {
   background-color: var(--beige);
 }
 
-.projects_section {
-  background-color: var(--darkblue);
-  color: var(--darkbeige);
+.container_portrait {
+  align-self: flex-start;
+}
+
+.container_portrait::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  margin-top: 1rem;
+  width: 100%;
+  height: 75px;
+  background-color: var(--darkbeige);
+}
+
+.portrait {
+  width: 100px;
+  height: 100px;
+  border: 2px solid var(--darkblue);
+  border-radius: 50%;
+  position: relative;
+  z-index: 90;
 }
 
 .circle {
   background-color: floralwhite;
   border: none;
   border-radius: 45%;
+}
+
+.projects_section {
+  background-color: var(--darkblue);
+  color: var(--darkbeige);
+}
+
+.socials_section {
+  justify-content: space-between;
 }

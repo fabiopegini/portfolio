@@ -1,0 +1,37 @@
+.social_card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--lightblue);
+  padding: 0.5rem;
+  border: 1px solid var(--darkblue);
+  border-radius: 0.25rem;
+  user-select: none;
+}
+
+.social_card:hover {
+  cursor: pointer;
+}
+
+.social_card:active {
+  background-color: var(--grayblue);
+  & .social_name {
+    color: white;
+  }
+}
+
+.social_card svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.social_name {
+  color: var(--darkblue);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.social_url {
+  text-decoration: none;
+}

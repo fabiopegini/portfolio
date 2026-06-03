@@ -1,0 +1,17 @@
+---
+import GithubSVG from '../images/GithubSVG.astro'
+import InstagramSVG from '../images/InstagramSVG.astro'
+import MailSVG from '../images/MailSVG.astro'
+import LinkedinSVG from '../images/LinkedinSVG.astro'
+import '../styles/social_card.css'
+
+const { name, svg, url } = Astro.props
+const SVG = svg.toLowerCase()
+---
+<a href={SVG !== 'email' ? url : 'mailto:fipegini@gmail.com'} class="social_card social_url" target="_blank" referrerpolicy="no-referrer">
+  {SVG === 'instagram' && <InstagramSVG/>}
+  {SVG === 'github' && <GithubSVG />}
+  {SVG === 'email' && <MailSVG />}
+  {SVG === 'linkedin' && <LinkedinSVG />}
+  <p class="social_name">{name}</p>
+</a>
