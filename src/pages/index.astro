@@ -26,15 +26,18 @@ const technologies = ['Typescript', 'React', 'Node']
 		<section class="intro_section">
 			<div class="container_portrait">
 				<Image class='portrait' src={portrait} alt='Foto retrato' />
+				<h1>Hola, soy Fabio <span class="circle">👋</span></h1>
 			</div>
-			<h1>Hola, soy Fabio <span class="circle">👋</span></h1>
 			<p>Soy desarrollador web autodidacta. Llevo 3 años aprendiendo desarrollo web, utilizando recursos de aprendizaje en internet como: <span class="cursive">FullStackOpen, FreeCodeCamp, Roadmap.sh, Youtube,</span> entre otros.
 			</p>
 			<p>
-				Ha sido un proceso de constancia, disciplina, y busqueda. Además, diseñar, programar y aprender son actividades que realmente disfruto, y gracias a esto he logrado aprender a utilizar tecnologías como: <span class="bold">Stack MERN <span class="cursive">(MongoDB, Express, React, Node)</span>, SQL, Astro, Typescript y Python.</span>
+				Ha sido un proceso de perseverancia, disciplina, y búsqueda. 
+				Además, he descubierto que diseñar, programar y aprender son actividades que realmente disfruto. 
+				Gracias a esto he logrado adquirir el conocimiento necesario para utilizar tecnologías como: 
+				<span class="bold">MongoDB, Express, React, Node, SQL, Astro, Typescript y Python.</span>
 			</p>
 			<p>
-			Por otra parte, he realizado el curso con certificado profesional:  <span class="bold cursive">Confección y Publicación de páginas web</span>. Esto con el objetivo de reforzar mis bases en HTML, CSS y Javascript.
+			Por otra parte, he realizado un curso con certificado profesional:  <span class="cursive">Confección y Publicación de páginas web</span>. Esto con el objetivo de reforzar mis bases en <span class="bold">HTML, CSS y Javascript</span>.
 			</p>
 		</section>
 		<section class="projects_section">
@@ -43,13 +46,10 @@ const technologies = ['Typescript', 'React', 'Node']
 			<ProjectCard title={title} img={img} description={description} technologies={technologies}/>
 		</section>
 		<section class="socials_section">
-			<h1>Contacto</h1>
-			<div class="container_row">
-				<SocialCard svg="Instagram" name="Instagram" url="https://instagram.com" />
-				<SocialCard svg="LinkedIn" name="LinkedIn" url="https://linkedin.com/in/fabiopegini" />
-				<SocialCard svg="Github" name="Github" url="https://github.com/fabiopegini" />
-				<SocialCard svg="Email" name="Email" />
-			</div>
+			<SocialCard svg="Github" name="Github" url="https://github.com/fabiopegini" />
+			<SocialCard svg="LinkedIn" name="LinkedIn" url="https://linkedin.com/in/fabiopegini" />
+			<SocialCard svg="Email" name="Email" />
+			<SocialCard svg="Instagram" name="Instagram" url="https://instagram.com" />
 		</section>
 	</main>
 </BaseLayout>

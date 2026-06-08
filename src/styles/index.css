@@ -1,7 +1,9 @@
 main {
-  margin-top: 1rem;
-  padding: 1rem 0;
   width: 100%;
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 img {
@@ -18,33 +20,52 @@ section {
   align-items: center;
   gap: 0.75rem;
   color: var(--darkblue);
+  border: 1px solid var(--darkblue);
+  border-top: none;
+  border-bottom: none;
 }
 
 .intro_section {
   background-color: var(--beige);
+  gap: 1rem;
 }
 
 .container_portrait {
+  width: 100%;
   align-self: flex-start;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  z-index: 90;
 }
 
-.container_portrait::after {
+.container_portrait > h1 {
+  align-self: flex-end;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0 0.75rem;
+  border-radius: 1rem;
+}
+
+.intro_section::after {
   content: "";
   position: absolute;
   left: 0;
-  margin-top: 1rem;
+  margin-top: -1rem;
   width: 100%;
-  height: 75px;
-  background-color: var(--darkbeige);
+  height: 95px;
+  background-color: var(--darkblue);
 }
 
 .portrait {
-  width: 100px;
-  height: 100px;
+  width: 120px;
+  height: 120px;
   border: 2px solid var(--darkblue);
   border-radius: 50%;
   position: relative;
-  z-index: 90;
 }
 
 .circle {
@@ -59,5 +80,29 @@ section {
 }
 
 .socials_section {
+  background-color: var(--beige);
+  flex-direction: row;
   justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 550px) {
+  .intro_section::after {
+    height: 65px;
+  }
+}
+
+@media (min-width: 650px) {
+  body {
+    background-color: var(--darkbeige);
+  }
+
+  section {
+    max-width: 750px;
+  }
+
+  .intro_section::after {
+    width: 750px;
+    left: calc(50% - 375px);
+  }
 }

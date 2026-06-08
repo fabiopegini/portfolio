@@ -1,9 +1,10 @@
 .social_card {
+  min-width: 8rem;
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 0.5rem;
-  background-color: var(--lightblue);
+  background-color: #eee;
   padding: 0.5rem;
   border: 1px solid var(--darkblue);
   border-radius: 0.25rem;
