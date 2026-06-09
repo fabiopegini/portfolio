@@ -69,9 +69,25 @@ section {
 }
 
 .circle {
+  padding: 0.05rem;
+  padding-top: 0;
   background-color: floralwhite;
-  border: none;
-  border-radius: 45%;
+  border-radius: 50%;
+  animation-name: wave;
+  animation-duration: 1.4s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes wave {
+  0% {
+    transform: rotate(12deg);
+  }
+  50% {
+    transform: rotate(-12deg);
+  }
+  100% {
+    transform: rotate(12deg);
+  }
 }
 
 .projects_section {
@@ -82,8 +98,19 @@ section {
 .socials_section {
   background-color: var(--beige);
   flex-direction: row;
-  justify-content: space-between;
+  justify-content: space-around;
   flex-wrap: wrap;
+}
+
+@media (max-width: 400px) {
+  h1 {
+    margin-top: 0.75rem;
+    font-size: 1.9rem;
+  }
+
+  section {
+    padding: 3rem 1rem;
+  }
 }
 
 @media (min-width: 550px) {
