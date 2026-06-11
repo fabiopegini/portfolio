@@ -4,21 +4,30 @@
   justify-content: center;
   align-items: center;
   gap: 0.5rem;
-  background-color: #eee;
+  background: linear-gradient(#ddd, #eee);
   padding: 0.5rem;
-  border: 1px solid var(--darkblue);
+  border: 1px solid var(--gray);
   border-radius: 0.25rem;
   user-select: none;
+  transition: all 100ms ease;
 }
 
 .social_card:hover {
   cursor: pointer;
+  background: linear-gradient(#eee, #ddd);
+}
+
+.social_card:hover svg {
+  fill: var(--darkgray);
 }
 
 .social_card:active {
-  background-color: var(--grayblue);
+  background: linear-gradient(#ccc, #ddd);
   & .social_name {
-    color: white;
+    color: var(--gray);
+  }
+  &:hover svg {
+    fill: var(--gray);
   }
 }
 

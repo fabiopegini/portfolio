@@ -10,7 +10,7 @@ import SocialCard from "../components/SocialCard.astro"
 
 const pageTitle = 'Portfolio 💻'
 
-const title = "Modulo de usuarios con Auth"
+const title = "Modulo de usuarios Auth"
 
 const img = {
 	src: placeholderImg,
@@ -23,7 +23,7 @@ const technologies = ['Typescript', 'React', 'Node']
 
 <BaseLayout pageTitle={pageTitle}>
 	<main>
-		<section class="intro_section">
+		<section class="intro_section" id="intro">
 			<div class="container_portrait">
 				<Image class='portrait' src={portrait} alt='Foto retrato' />
 				<h1>Hola, soy Fabio <span class="circle">👋</span></h1>
@@ -39,13 +39,14 @@ const technologies = ['Typescript', 'React', 'Node']
 			<p>
 			Por otra parte, he realizado un curso con certificado profesional:  <span class="cursive">Confección y Publicación de páginas web</span>. Esto con el objetivo de reforzar mis bases en <span class="bold">HTML, CSS y Javascript</span>.
 			</p>
+			<div id="projects_anchor"/>
 		</section>
 		<section class="projects_section">
 			<h1>Mis proyectos</h1>
 			<ProjectCard title={title} img={img} description={description} technologies={technologies}/>
 			<ProjectCard title={title} img={img} description={description} technologies={technologies}/>
 		</section>
-		<section class="socials_section">
+		<section class="socials_section" id="contact">
 			<SocialCard svg="Github" name="Github" url="https://github.com/fabiopegini" />
 			<SocialCard svg="LinkedIn" name="LinkedIn" url="https://linkedin.com/in/fabiopegini" />
 			<SocialCard svg="Email" name="Email" />

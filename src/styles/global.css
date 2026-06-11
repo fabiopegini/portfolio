@@ -1,5 +1,9 @@
 @import "colors.css";
 
+html {
+  scroll-behavior: smooth;
+}
+
 * {
   font-family: "Work sans", sans-serif;
   margin: 0;

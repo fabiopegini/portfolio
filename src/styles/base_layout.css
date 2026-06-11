@@ -19,12 +19,14 @@ nav {
   justify-content: center;
   align-items: center;
   border-radius: 0.5rem;
-  border: 1px solid var(--darkblue);
+  border: 1px solid var(--gray);
 }
 
 nav > a {
   padding: 0.5rem;
   background-color: var(--beige);
+  background: linear-gradient(#ddd, #eee);
+  border-right: 1px solid var(--gray);
   color: var(--darkblue);
   font-weight: 500;
   text-decoration: none;
@@ -42,33 +44,18 @@ nav > a:nth-of-type(2) {
 }
 
 nav > a:hover {
-  color: var(--darkred);
-  text-shadow: 0 0 0 var(--darkred);
+  background: linear-gradient(#eee, #ddd);
 }
 
 nav > a:active {
-  color: white;
-  text-shadow: 0 0 0 white;
-}
-
-nav > a::after {
-  position: relative;
-  bottom: 2px;
-  left: 0.5rem;
-  content: "";
-  font-size: 0.5rem;
-  border-right: 1px solid var(--darkblue);
-  opacity: 0.5;
+  color: var(--gray);
+  background: linear-gradient(#ddd, #eee);
 }
 
 nav > a:last-child {
+  border: none;
   border-bottom-left-radius: 0rem;
   border-top-left-radius: 0rem;
   border-bottom-right-radius: 0.5rem;
   border-top-right-radius: 0.5rem;
-}
-
-nav > a:last-child::after {
-  border-right: none;
-  margin: 0;
 }
